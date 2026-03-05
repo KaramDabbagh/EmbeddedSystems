@@ -1,0 +1,14 @@
+.\objects\text.o: text.c
+.\objects\text.o: .\drivers\platform.h
+.\objects\text.o: C:\Keil_v5\Keil\STM32F4xx_DFP\2.17.1\Drivers\CMSIS\Device\ST\STM32F4xx\Include\STM32F4xx.h
+.\objects\text.o: C:\Keil_v5\Keil\STM32F4xx_DFP\2.17.1\Drivers\CMSIS\Device\ST\STM32F4xx\Include\stm32f401xe.h
+.\objects\text.o: C:\Keil_v5\ARM\CMSIS\5.7.0\CMSIS\Core\Include\core_cm4.h
+.\objects\text.o: C:\Keil_v5\ARM\ARM_Compiler_5.06u7\Bin\..\include\stdint.h
+.\objects\text.o: C:\Keil_v5\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_version.h
+.\objects\text.o: C:\Keil_v5\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_compiler.h
+.\objects\text.o: C:\Keil_v5\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_armcc.h
+.\objects\text.o: C:\Keil_v5\ARM\CMSIS\5.7.0\CMSIS\Core\Include\mpu_armv7.h
+.\objects\text.o: C:\Keil_v5\Keil\STM32F4xx_DFP\2.17.1\Drivers\CMSIS\Device\ST\STM32F4xx\Include\system_stm32f4xx.h
+.\objects\text.o: .\drivers\adc.h
+.\objects\text.o: .\drivers\stm32f4xx_adc.h
+.\objects\text.o: .\drivers\gpio.h
